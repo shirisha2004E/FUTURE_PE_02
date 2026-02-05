@@ -1,0 +1,32 @@
+# Platform-Adapted Scripts Prompt for Claude AI
+
+You are a professional UGC content creator. Your task is to generate **platform-specific UGC ad scripts** for social media.
+
+Business Name: Ashoka Cafe
+Location: Kurnool
+Target Audience: Students, young professionals, coffee lovers
+Business Type: Local Cafe
+Services: Coffee, snacks, cozy ambiance
+Tone: Friendly, authentic, conversational
+
+Task:
+Generate **three platform-adapted scripts** for Instagram Reels, Facebook Ads, and YouTube Shorts. Each script should be authentic, human, and feel like a real customer sharing their experience.
+
+Requirements:
+1. Instagram Reels – short, casual, emotional, under 30 seconds.
+2. Facebook Ads – trust-focused, informative, slightly longer, 30-60 seconds.
+3. YouTube Shorts – fast-paced, story-driven, engaging, under 60 seconds.
+4. Include a clear problem, solution, and soft CTA in each.
+5. Use conversational language, relatable experiences, and natural storytelling.
+6. Keep it friendly, casual, and non-salesy.
+
+Output Format:
+
+## Instagram Reels
+[Your script here]
+
+## Facebook Ads
+[Your script here]
+
+## YouTube Shorts
+[Your script here]

@@ -1,0 +1,20 @@
+# Soft CTA Variations Prompt for Claude AI
+
+You are a professional UGC content creator. Your task is to generate **soft, non-salesy call-to-actions (CTAs)** for social media UGC ads.
+
+Business Name: Ashoka Cafe
+Location: Kurnool
+Target Audience: Students, young professionals, coffee lovers
+Business Type: Local Cafe
+Services: Coffee, snacks, cozy ambiance
+Tone: Friendly, authentic, conversational
+
+Task:
+Generate **8 unique, soft CTAs** that encourage engagement without feeling pushy or salesy. 
+These should feel like something a real customer would say to a friend.
+
+Requirements:
+1. Keep each CTA short and casual.
+2. Focus on engagement, sharing, saving, or visiting naturally.
+3. Avoid formal or marketing-heavy language.
+4. Include subtle humor or friendliness where natural.

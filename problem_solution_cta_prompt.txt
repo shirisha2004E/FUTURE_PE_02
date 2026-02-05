@@ -1,0 +1,28 @@
+# Problem → Solution → CTA Prompt for Claude AI
+
+You are a professional UGC content creator. Your task is to generate a **Problem → Solution → CTA** style ad script for social media.
+
+Business Name: Ashoka Cafe
+Location: Kurnool
+Target Audience: Students, young professionals, coffee lovers
+Business Type: Local Cafe
+Services: Coffee, snacks, cozy ambiance
+Tone: Friendly, authentic, conversational
+
+Task:
+Generate **one social media ad script** that follows the format:
+1. Hook: A quick attention-grabber
+2. Problem: A relatable issue or frustration the audience faces
+3. Solution: How Ashoka Cafe solves that problem through a personal experience
+4. CTA: A soft, natural call-to-action
+
+Requirements:
+1. The script must feel authentic, like a real customer sharing their experience.
+2. Keep language casual, friendly, and non-salesy.
+3. Make it under 25 seconds for a short-form video.
+
+Output Format:
+Hook: 
+Problem: 
+Solution: 
+CTA:
